@@ -5,6 +5,8 @@ startup items, privacy permissions, battery and network in one app. It shows
 what each action will do before it runs, and files you remove go to the Trash
 after a review, unless it tells you they are deleted for good.
 
+![The Overview page, with a live picture of the inside of the Mac](images/overview.png)
+
 ## [Download Flightwell](https://github.com/Jamahl/flightwell-download/releases/latest/download/Flightwell.dmg)
 
 You need macOS 14 or later, on Apple silicon or Intel.
@@ -27,6 +29,27 @@ Apple membership. Only continue if you trust where you got it.
 **No Open Anyway button?** It is there for about an hour after you try to open
 the app. Open Flightwell again, then go back to Settings. On a work or school
 Mac, your IT team may have switched this off.
+
+## A look inside
+
+**Disk Map** shows what fills your disk.
+
+![Disk Map, with folders drawn as coloured blocks by size](images/disk-map.png)
+
+**Cleanup** explains what it found, and you review every file before it goes.
+
+![Cleanup, with caches, logs and crash reports ticked for review](images/cleanup.png)
+
+**Startup Items** shows what starts by itself, and points out what looks unusual.
+
+![Startup Items, with one unusual item highlighted](images/startup-items.png)
+
+**Hidden controls** put settings most people never see one click away, in light
+or dark. You can also show the Terminal command behind each one.
+
+![Power & Sleep in light mode, with the command under each control](images/power.png)
+
+The names, files and sizes in these pictures are made up.
 
 ## Permissions
 
