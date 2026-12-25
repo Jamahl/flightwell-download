@@ -1,7 +1,13 @@
 # Flightwell
 
-Mission control for your Mac. Flightwell shows hidden macOS settings, storage,
-startup items, privacy permissions, battery and network in one app. It shows
+**Your Mac can do far more than it shows you.** macOS is full of hidden settings
+and Terminal commands that most people never hear about. Flightwell exists to
+put them in your hands: it finds them, explains them in plain words and turns
+them into simple switches and buttons. You don't need to know any commands, but
+you can see the one behind each control if you are curious.
+
+It is also mission control for the rest of your Mac: storage, startup items,
+privacy permissions, battery, performance and network in one app. It shows
 what each action will do before it runs, and files you remove go to the Trash
 after a review, unless it tells you they are deleted for good.
 
