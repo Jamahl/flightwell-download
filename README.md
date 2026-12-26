@@ -95,7 +95,9 @@ needs one, and you can say no.
 | Notifications, running in the background | Only if you switch on Flightwell Watch. |
 
 Some settings need an administrator's password. macOS asks for it in its own
-window, and Flightwell never sees it.
+window, and Flightwell never sees it. After that you can make more changes for
+up to 5 minutes without typing it again. Click **Unlocked** at the top to end
+that sooner.
 
 ## Remove
 
