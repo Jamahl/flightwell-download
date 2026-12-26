@@ -99,6 +99,10 @@ window, and Flightwell never sees it. After that you can make more changes for
 up to 5 minutes without typing it again. Click **Unlocked** at the top to end
 that sooner.
 
+To use Touch ID instead, run **Use Touch ID for admin commands** on the Privacy
+& Sharing page. It opens Terminal, because macOS does not let Flightwell change
+that setting itself. It then also works for `sudo` commands in Terminal.
+
 ## Remove
 
 Switch off Flightwell Watch if you use it, quit Flightwell, then drag it from
